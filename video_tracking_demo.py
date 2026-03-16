@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from skimage.color import rgb2gray
 from skimage.filters import threshold_otsu
 
-video = imageio.get_reader("vtest.avi")
+video = imageio.get_reader("vtest.avi")  
 
 background = None
 centroids = []
